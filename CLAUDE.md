@@ -27,8 +27,8 @@ Use short paragraphs with one idea each, and plain, direct words. Bold only the 
 
 - Done: project setup. The app runs and shows 7 seeded items as a plain list.
 - Done: Neon wiring for Postgres and Object Storage (`neon.ts`, `src/lib/storage.ts`, `/api/health`, `npm run check:neon`). Deployed and checked against Neon on 8 Dec: `/api/health` reports both services ok and the home page lists the 7 seeded items.
-- Not done yet on the owner's PC: `git init` and the first push.
-- `.github/workflows/ci.yml` still has to be created by hand. It runs `npm ci`, then lint, typecheck, test and build on Node from `.nvmrc`.
+- Done: first push to GitHub (`trevormheath/ducks`, branch `main`) on 8 Dec.
+- Done: CI (`.github/workflows/ci.yml`). It runs `npm ci`, then lint, typecheck, test and build on every push, and the first run passed.
 - **Next: week 1.** The owner implements `nextDueDate()` and `getStatus()` in `src/lib/schedule.ts`. They turn the `it.todo` specs in `src/lib/schedule.test.ts` into real tests first.
 
 ## Commands
